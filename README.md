@@ -55,7 +55,7 @@ First lines of the race report from go run -race:
 
     ==================
     WARNING: DATA RACE
-    Read at 0x00c000018108 by goroutine 9:
+    Read at 0x00c000096088 by goroutine 8:
 
 n++ is three steps: read, add, write. Worker 1 reads 5, worker 2 reads 5, worker 1 writes 6,
 worker 2 writes 6. Two increments happened but the counter grew by one. Getting 20000 once only means
